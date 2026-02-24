@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Juego de Cartas Mejorado</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 { color: #333; }
+    .mesa {
+      display: flex;
+      justify-content: space-around;
+      margin: 20px 0;
+    }
+    .jugador, .cpu {
+      background: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      width: 40%;
+    }
+    img { width: 100px; margin: 10px; }
+    #resultado { font-size: 1.5em; font-weight: bold; margin-top: 20px; }
+    #marcador { font-size: 1.2em; margin-top: 10px; }
+    button {
+      padding: 10px 20px;
+      font-size: 1em;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover { background-color: #0056b3; }
+  </style>
+</head>
+<body>
+  <h1>Juego de Cartas: Carta más alta</h1>
+
+  <div class="mesa">
+    <div class="jugador">
+      <h2>Jugador</h2>
+      <div id="jugador"></div>
+    </div>
+
+    <div class="cpu">
+      <h2>CPU</h2>
+      <div id="cpu"></div>
+    </div>
+  </div>
+
+  <div id="resultado">Haz clic en "Jugar" para empezar</div>
+  <div id="marcador">Jugador: 0 | CPU: 0</div>
+
+  <button onclick="jugar()">Jugar</button>
+
+  <script src="./script/script.js"></script>
+</body>
+</html>
