@@ -1,50 +1,23 @@
 body {
-    font-family: Arial, sans-serif;
+    background-color: #0b6623;
+    color: white;
     text-align: center;
-    background-color: #f4f4f4;
-    margin: 0;
-    padding: 20px;
+    font-family: Arial;
 }
 
-h1 {
-    color: #333;
-}
-
-.mesa {
+.game {
     display: flex;
     justify-content: space-around;
-    margin: 20px 0;
-}
-
-.jugador, .cpu {
-    background: #fff;
-    padding: 15px;
-    border-radius: 8px;
-    box-shadow: 0 0 10px rgba(0,0,0,0.2);
-    width: 40%;
+    margin: 30px;
 }
 
 img {
-    width: 120px;
-    margin: 10px;
-}
-
-#resultado {
-    font-size: 1.5em;
-    font-weight: bold;
-    margin-top: 20px;
+    width: 80px;
+    margin: 5px;
 }
 
 button {
     padding: 10px 20px;
-    font-size: 1em;
-    background-color: #007bff;
-    color: white;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-button:hover {
-    background-color: #0056b3;
+    margin: 10px;
+    font-size: 16px;
 }
